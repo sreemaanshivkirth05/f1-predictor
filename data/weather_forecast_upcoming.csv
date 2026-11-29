@@ -1,2 +1,3 @@
 circuit_id,circuit_name,race_date,days_until_race,forecast_updated_at,air_temp_avg_c,track_temp_avg_c,humidity_avg_pct,rainfall_total_mm,rain_probability_pct,rain_flag,cloudcover_avg_pct,windspeed_avg_kmh,windspeed_max_kmh,winddirection_avg,pressure_avg_hpa
-losail,Qatar GP,2026-11-29,1,2026-11-28 16:28,25.4,27.2,62.0,0.0,0.0,0,89.8,9.2,13.8,110.4,1015.9
+losail,Qatar GP,2026-11-29,0,2026-11-29 16:37,25.6,27.3,56.1,0.0,0.0,0,84.8,8.5,10.5,90.0,1016.2
+yas_marina,Abu Dhabi GP,2026-12-06,7,2026-11-29 16:37,27.3,30.9,56.8,0.0,0.0,0,0.0,10.6,13.7,331.4,1012.9
