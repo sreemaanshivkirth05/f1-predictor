@@ -1,2 +1,2 @@
 circuit_id,circuit_name,race_date,days_until_race,forecast_updated_at,air_temp_avg_c,track_temp_avg_c,humidity_avg_pct,rainfall_total_mm,rain_probability_pct,rain_flag,cloudcover_avg_pct,windspeed_avg_kmh,windspeed_max_kmh,winddirection_avg,pressure_avg_hpa
-yas_marina,Abu Dhabi GP,2026-12-06,6,2026-11-30 20:37,27.0,29.7,55.4,0.0,0.0,0,0.0,18.3,22.8,322.9,1014.1
+yas_marina,Abu Dhabi GP,2026-12-06,3,2026-12-03 09:34,25.8,29.1,67.5,0.0,0.0,0,1.0,11.4,14.9,320.9,1013.6
